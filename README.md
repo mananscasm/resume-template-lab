@@ -8,6 +8,8 @@ This repository is designed to be useful, beginner-friendly, and contribution-fr
 
 ## Contents
 
+- `templates/sde-student-resume.md`: ATS-friendly student SDE resume template.
+- `docs/ATS-CHECKLIST.md`: resume checklist for recruiter and ATS readability.
 - `docs/ROADMAP.md`: planned improvements and contribution ideas.
 - `.github/ISSUE_TEMPLATE`: structured issue templates.
 - `.github/workflows/repo-health.yml`: lightweight repository quality checks.
